@@ -146,6 +146,7 @@ window#waybar.hidden {
 
 #taskbar {
   background: rgba(255, 255, 255, 0.5);
+  padding: 0;
 }
 
 #taskbar button:not(.active) {
