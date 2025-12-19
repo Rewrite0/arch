@@ -1,8 +1,6 @@
-// spawn-at-startup "xwayland-satellite"
 spawn-at-startup "~/arch/system_script/init_dark_mode"
 
 environment {
-  DISPLAY ":0"
 }
 
 // 跳过热键帮助
