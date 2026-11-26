@@ -1,6 +1,16 @@
+include "dms/colors.kdl"
+include "dms/layout.kdl"
+include "dms/alttab.kdl"
+include "dms/binds.kdl"
+include "dms/cursor.kdl"
+include "dms/outputs.kdl"
+include "dms/wpblur.kdl"
+
 spawn-at-startup "~/arch/system_script/init_dark_mode"
 
 environment {
+  QT_QPA_PLATFORMTHEME "gtk3"
+  QT_QPA_PLATFORMTHEME_QT6 "gtk3"
 }
 
 // 跳过热键帮助
@@ -180,7 +190,7 @@ window-rule {
 }
 
 window-rule {
-    match app-id="Code"
+    match app-id=r#"code"#
     match app-id=r#"zed"#
 
     default-column-width { proportion 0.66667; }
@@ -192,6 +202,8 @@ window-rule {
     match app-id="Emulator"
     // bitwarden
     match app-id="chrome-nngceckbapebfimnlniiiahkandclblb-Default"
+    match app-id="Snipaste"
+
     open-floating true
 }
 
@@ -425,3 +437,4 @@ binds {
     // moving the mouse or pressing any other key.
     Mod+Shift+P { power-off-monitors; }
 }
+

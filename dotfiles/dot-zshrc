@@ -44,3 +44,5 @@ zstyle :prompt:pure:git:fetch only_upstream yes
 
 source ~/.config/zsh/aliases.zsh
 source ~/.config/environment.d/var.conf
+
+export CLAUDE_CODE_NO_FLICKER=1
